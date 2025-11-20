@@ -1,0 +1,149 @@
+[
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Asset, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IAssetService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/Asset",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Asset, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IAssetService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Insert",
+    "RelativePath": "api/Asset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityDto",
+        "Type": "MISAQuanLyTaiSan.Core.Dtos.AssetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Asset, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IAssetService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/Asset/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Asset, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IAssetService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/Asset/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "entityDto",
+        "Type": "MISAQuanLyTaiSan.Core.Dtos.AssetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.BaseController\u00603[[MISAQuanLyTaiSan.Core.Entities.Asset, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Dtos.AssetDto, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[MISAQuanLyTaiSan.Core.Interface.Services.IAssetService, MISAQuanLyTaiSan.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Asset/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.AssetController",
+    "Method": "DeleteMultipleAssets",
+    "RelativePath": "api/Asset/multiple",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assetIds",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.AssetController",
+    "Method": "GetNewAssetCode",
+    "RelativePath": "api/Asset/new-code",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "currentCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MISAQuanLyTaiSanBE.api.Controllers.AssetController",
+    "Method": "GetAssetsPaging",
+    "RelativePath": "api/Asset/paging",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageIndex",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "searchText",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "departmentId",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "assetTypeId",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
